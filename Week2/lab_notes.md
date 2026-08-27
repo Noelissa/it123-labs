@@ -23,7 +23,7 @@
 
 ### Deviations from Guide
 - Used username `student` instead of `admin` (Ubuntu reserves `admin` as a system group name)
-- Used simplified password after initial login issues with special characters
+
 
 ### Part 3 – Organization
 - Created folder: `it123-labs/VMs/`
